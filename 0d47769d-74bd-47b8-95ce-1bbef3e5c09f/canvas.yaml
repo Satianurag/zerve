@@ -1,0 +1,222 @@
+id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+name: new
+project_id: 7442454f-3ebc-4a8c-a82f-daae3136ca8d
+global_imports: []
+python_global_imports: ''
+r_global_imports: ''
+requirements: []
+linux_packages: []
+environment_variables: []
+is_public: true
+organization_id: fef3ddb7-069d-468d-9e57-ccce323a0419
+layers:
+- blocks:
+  - auto_size: false
+    canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    compute_settings: null
+    description: 'Analyzes user lifecycle: first/last events, lifespan distribution,
+      retention, event frequency per user, and identifies free vs. upgraded users
+      by credit usage patterns'
+    height: 1000
+    id: 0a07f37f-94d5-409f-abc5-5605617c1131
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    name: user_lifecycle_analysis
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 4000
+    y: 0
+  - auto_size: false
+    canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    compute_settings: null
+    description: 'Engineers 18 behavioral features and calculates weighted success
+      score across 5 dimensions: engagement, reproducibility, workflow complexity,
+      retention, and monetization signals'
+    height: 1000
+    id: 22d77379-90ff-4d6a-9e5a-11648da51f01
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    name: feature_engineering
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 8000
+    y: 0
+  - auto_size: false
+    canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    compute_settings: null
+    description: 'Generates 4 publication-ready visualizations of behavioral drivers:
+      feature importance ranking, tier behavioral fingerprints, champion/low user
+      multipliers, and model performance metrics'
+    height: 1000
+    id: 3d873ce8-91c5-4a32-ab09-bd1569fa5e7e
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    name: success_behavior_charts
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 12000
+    y: 0
+  - auto_size: false
+    canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    compute_settings: null
+    description: Analyzes temporal patterns (daily/weekly/hourly activity), sessions,
+      event sequences, and data completeness to identify behavioral and monetization
+      signals for success prediction
+    height: 1000
+    id: 66cabb73-5bcf-4a2e-8c6d-750898e7c4d9
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    name: temporal_session_analysis
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 6000
+    y: 0
+  - auto_size: false
+    canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    compute_settings: null
+    description: 'Generates 6 publication-quality data visualizations with styled
+      charts showing user success metrics: tier distribution donut, feature importance
+      bar chart, behavior funnel, free vs upgraded divergence, time-to-success CDF,
+      and behavioral heatmap.'
+    height: 1000
+    id: 784daddc-5df2-4103-a7d2-41eb70910b9d
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    name: visual_narrative_charts
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 14000
+    y: 0
+  - auto_size: false
+    canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    compute_settings: null
+    description: Trains gradient boosted regression & classification models to predict
+      user success score and tier, computing permutation-based feature importance
+      to identify top 7 behavioral drivers and tier profiles
+    height: 1000
+    id: 8f3c9055-5d9d-4c1c-a1f3-de1e730259f4
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    name: success_model_xgboost_shap
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 10000
+    y: 0
+  - auto_size: false
+    canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    compute_settings: null
+    description: "Comprehensive markdown report analyzing behavioral predictors of\
+      \ user success on Zerve platform, featuring composite success scoring (R\xB2\
+      =0.9959), 5-tier user segmentation, top findings on feature diversity & AI agent\
+      \ adoption, and 5 prioritized product recommendations"
+    height: 1000
+    id: bdee32f5-870f-4828-9b57-9e0942cb1806
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    name: executive_summary_report
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 16000
+    y: 0
+  - auto_size: false
+    canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    compute_settings: null
+    description: Performs comprehensive exploratory data analysis on hackathon dataset,
+      reporting shape, data types, missing values, statistics, distributions, and
+      data quality flags.
+    height: 1000
+    id: d7849863-9f70-4a6c-bd6e-5875ce82c839
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    name: eda_overview
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 0
+  - auto_size: false
+    canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    compute_settings: null
+    description: Analyzes event type distribution and categorizes them into business
+      workflows (onboarding, canvas actions, billing, etc.)
+    height: 1000
+    id: dc97bf49-88c7-4450-9ff8-5dade3df9fa7
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    name: event_type_analysis
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 0
+  canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+  edges:
+  - canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    id: 2e6afa79-dc46-4fa8-a138-78a1dd0967b9
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    source: 0a07f37f-94d5-409f-abc5-5605617c1131
+    target: 66cabb73-5bcf-4a2e-8c6d-750898e7c4d9
+  - canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    id: 7c4c42b9-11a9-432d-87ca-95f2e2c75c7c
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    source: 3d873ce8-91c5-4a32-ab09-bd1569fa5e7e
+    target: 784daddc-5df2-4103-a7d2-41eb70910b9d
+  - canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    id: 96b34c06-57f1-4c94-9f7e-60d1f3b81056
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    source: 8f3c9055-5d9d-4c1c-a1f3-de1e730259f4
+    target: 3d873ce8-91c5-4a32-ab09-bd1569fa5e7e
+  - canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    id: a8e34c5d-d088-4b3c-a7c7-afa1747d415f
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    source: 22d77379-90ff-4d6a-9e5a-11648da51f01
+    target: 8f3c9055-5d9d-4c1c-a1f3-de1e730259f4
+  - canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    id: ae57c0f3-0afc-4c52-9e19-612f12081362
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    source: dc97bf49-88c7-4450-9ff8-5dade3df9fa7
+    target: 0a07f37f-94d5-409f-abc5-5605617c1131
+  - canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    id: b4ee1c38-4fa3-4983-92a6-3bb303e80433
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    source: 66cabb73-5bcf-4a2e-8c6d-750898e7c4d9
+    target: 22d77379-90ff-4d6a-9e5a-11648da51f01
+  - canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    id: fb93a722-4180-4be5-8cbe-3c7e50a812d0
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    source: d7849863-9f70-4a6c-bd6e-5875ce82c839
+    target: dc97bf49-88c7-4450-9ff8-5dade3df9fa7
+  - canvas_id: 0d47769d-74bd-47b8-95ce-1bbef3e5c09f
+    id: fed04b85-66cf-4791-8c81-938cec266b52
+    layer_id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+    source: 784daddc-5df2-4103-a7d2-41eb70910b9d
+    target: bdee32f5-870f-4828-9b57-9e0942cb1806
+  id: 9ce0f1db-ed8c-4678-8144-9b33d45166bb
+  name: Development
+  type: 1
+assets: []
